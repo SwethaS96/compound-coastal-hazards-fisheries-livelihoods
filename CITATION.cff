@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article. Update this file when the article is published."
+title: "Analysis code for compound coastal hazards and fisheries livelihoods along the Thangassery–Inayam coast"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Sivakumar"
+    given-names: "Swetha"
+  - family-names: "Rajayyan"
+    given-names: "Job"
+  - family-names: "Martin"
+    given-names: "Max"
+  - family-names: "VP"
+    given-names: "Godwin"
+  - family-names: "Lee"
+    given-names: "Ming-An"
+  - family-names: "Matovu"
+    given-names: "Baker"
+  - family-names: "Mammel"
+    given-names: "Mubarak"

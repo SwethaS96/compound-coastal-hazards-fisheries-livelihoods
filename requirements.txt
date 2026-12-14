@@ -1,0 +1,12 @@
+numpy
+pandas
+xarray
+scipy
+matplotlib
+cartopy
+tqdm
+pymannkendall
+statsmodels
+netCDF4
+h5netcdf
+openpyxl

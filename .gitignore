@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and generated outputs
+data/*
+!data/README.md
+outputs/*
+!outputs/README.md
+*.nc
+*.nc4
+*.grib
+*.grb
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.zarr/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.tif
+*.tiff
+
+# OS/editor
+.DS_Store
+.AppleDouble
+.vscode/
+.idea/
+
+# Secrets and local configuration
+.env
+.env.*
+config_local.py
